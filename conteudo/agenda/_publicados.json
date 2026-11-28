@@ -425,5 +425,22 @@
  "2026-11-27|eng.aliff|conteudo/artes/2026-11-27/eng-2-terreno-checar_LINK.png": {
   "status": "publicado",
   "quando": "2026-11-27 13:02"
+ },
+ "2026-11-28|autoescola-eldorado|conteudo/artes/2026-11-28/autoescola-eldorado-1-cor-placa_ENQUETE.png": {
+  "status": "publicado",
+  "quando": "2026-11-28 10:01"
+ },
+ "2026-11-28|autoescola-caarapo|conteudo/artes/2026-11-28/autoescola-caarapo-1-cor-placa_ENQUETE.png": {
+  "status": "publicado",
+  "quando": "2026-11-28 10:03"
+ },
+ "2026-11-28|autoescola-itaquirai|conteudo/artes/2026-11-28/autoescola-itaquirai-1-cor-placa_ENQUETE.png": {
+  "status": "falhou",
+  "quando": "2026-11-28 10:05",
+  "motivo": "elemento não apareceu: id/done_button$"
+ },
+ "2026-11-28|cfcinteligente|conteudo/artes/2026-11-28/cfcint-demo2_LINK.png": {
+  "status": "publicado",
+  "quando": "2026-11-28 10:07"
  }
 }
