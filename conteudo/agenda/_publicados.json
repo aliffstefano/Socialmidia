@@ -454,5 +454,20 @@
  "2026-11-28|autoescola-itaquirai|conteudo/artes/2026-11-28/autoescola-itaquirai-2-cor-placa-resposta.png": {
   "status": "publicado",
   "quando": "2026-11-28 19:03"
+ },
+ "2026-11-29|autoescola-eldorado|conteudo/artes/2026-11-29/autoescola-eldorado-viagem_ENQUETE.png": {
+  "status": "falhou",
+  "quando": "2026-11-29 10:02",
+  "motivo": "o serviço disse ok, mas o story não apareceu na conta"
+ },
+ "2026-11-29|autoescola-caarapo|conteudo/artes/2026-11-29/autoescola-caarapo-viagem_ENQUETE.png": {
+  "status": "falhou",
+  "quando": "2026-11-29 10:06",
+  "motivo": "não consegui posicionar o adesivo no y pedido"
+ },
+ "2026-11-29|autoescola-itaquirai|conteudo/artes/2026-11-29/autoescola-itaquirai-viagem_ENQUETE.png": {
+  "status": "falhou",
+  "quando": "2026-11-29 10:08",
+  "motivo": "elemento não apareceu: id/done_button$"
  }
 }
