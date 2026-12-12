@@ -1,0 +1,63 @@
+{
+ "_aprovado": true,
+ "autoescola-eldorado": {
+  "nome": "Nova Alvorada Eldorado",
+  "para": "DYALOG_ELDORADO",
+  "stories": [
+   {
+    "hora": "08:00",
+    "arte": "conteudo/artes/2026-12-18/autoescola-eldorado-1-festa_ENQUETE.png",
+    "sticker": "Enquete",
+    "opcoes": "Opções: Sou eu / Vamos de app",
+    "codigo": "18/12-A1"
+   },
+   {
+    "hora": "12:30",
+    "arte": "conteudo/artes/2026-12-18/autoescola-eldorado-2-lei-seca.png",
+    "sticker": "Nenhum",
+    "opcoes": "",
+    "codigo": "18/12-A2"
+   }
+  ]
+ },
+ "autoescola-caarapo": {
+  "nome": "Nova Alvorada Caarapó",
+  "para": "DYALOG_CAARAPO",
+  "stories": [
+   {
+    "hora": "08:00",
+    "arte": "conteudo/artes/2026-12-18/autoescola-caarapo-1-festa_ENQUETE.png",
+    "sticker": "Enquete",
+    "opcoes": "Opções: Sou eu / Vamos de app",
+    "codigo": "18/12-A1"
+   },
+   {
+    "hora": "12:30",
+    "arte": "conteudo/artes/2026-12-18/autoescola-caarapo-2-lei-seca.png",
+    "sticker": "Nenhum",
+    "opcoes": "",
+    "codigo": "18/12-A2"
+   }
+  ]
+ },
+ "autoescola-itaquirai": {
+  "nome": "Nova Alvorada Itaquiraí",
+  "para": "DYALOG_ITAQUIRAI",
+  "stories": [
+   {
+    "hora": "08:00",
+    "arte": "conteudo/artes/2026-12-18/autoescola-itaquirai-1-festa_ENQUETE.png",
+    "sticker": "Enquete",
+    "opcoes": "Opções: Sou eu / Vamos de app",
+    "codigo": "18/12-A1"
+   },
+   {
+    "hora": "12:30",
+    "arte": "conteudo/artes/2026-12-18/autoescola-itaquirai-2-lei-seca.png",
+    "sticker": "Nenhum",
+    "opcoes": "",
+    "codigo": "18/12-A2"
+   }
+  ]
+ }
+}

@@ -533,5 +533,85 @@
    "url": "WHATSAPP",
    "text": "Quero ser o próximo"
   }
- ]
+ ],
+ "1-cnh-presente_ENQUETE.png": [
+  {
+   "type": "poll",
+   "question": "CNH de presente?",
+   "options": [
+    "Eu daria",
+    "Quero ganhar"
+   ]
+  }
+ ],
+ "2-cnh-presente_LINK.png": [
+  {
+   "type": "link",
+   "url": "WHATSAPP",
+   "text": "Quero dar de presente"
+  }
+ ],
+ "1-viagem-checar_ENQUETE.png": [
+  {
+   "type": "poll",
+   "question": "O que confere primeiro?",
+   "options": [
+    "Pneus e estepe",
+    "Só o combustível"
+   ]
+  }
+ ],
+ "2-viagem-checklist.png": [],
+ "2-medo_CAIXINHA.png": [
+  {
+   "type": "question",
+   "question": "O que te dá medo no volante?"
+  }
+ ],
+ "1-festa_ENQUETE.png": [
+  {
+   "type": "poll",
+   "question": "Quem volta dirigindo?",
+   "options": [
+    "Sou eu",
+    "Vamos de app"
+   ]
+  }
+ ],
+ "2-lei-seca.png": [],
+ "1-janeiro_ENQUETE.png": [
+  {
+   "type": "poll",
+   "question": "Começa em janeiro?",
+   "options": [
+    "Bora!",
+    "Ainda pensando"
+   ]
+  }
+ ],
+ "2-janeiro_LINK.png": [
+  {
+   "type": "link",
+   "url": "WHATSAPP",
+   "text": "Quero começar em janeiro"
+  }
+ ],
+ "natal_SLIDER.png": [
+  {
+   "type": "slider",
+   "question": "Quanto você ama o Natal?",
+   "emoji": "😍"
+  }
+ ],
+ "1-placa-retorno_ENQUETE.png": [
+  {
+   "type": "poll",
+   "question": "O que essa placa quer dizer?",
+   "options": [
+    "Proibido retornar",
+    "Proibido virar à esquerda"
+   ]
+  }
+ ],
+ "2-placa-retorno-resposta.png": []
 }

@@ -1,0 +1,63 @@
+{
+ "_aprovado": true,
+ "autoescola-eldorado": {
+  "nome": "Nova Alvorada Eldorado",
+  "para": "DYALOG_ELDORADO",
+  "stories": [
+   {
+    "hora": "08:00",
+    "arte": "conteudo/artes/2026-12-15/autoescola-eldorado-1-viagem-checar_ENQUETE.png",
+    "sticker": "Enquete",
+    "opcoes": "Opções: Pneus e estepe ✅ / Só o combustível (resposta às 12h30)",
+    "codigo": "15/12-A1"
+   },
+   {
+    "hora": "12:30",
+    "arte": "conteudo/artes/2026-12-15/autoescola-eldorado-2-viagem-checklist.png",
+    "sticker": "Nenhum",
+    "opcoes": "",
+    "codigo": "15/12-A2"
+   }
+  ]
+ },
+ "autoescola-caarapo": {
+  "nome": "Nova Alvorada Caarapó",
+  "para": "DYALOG_CAARAPO",
+  "stories": [
+   {
+    "hora": "08:00",
+    "arte": "conteudo/artes/2026-12-15/autoescola-caarapo-1-viagem-checar_ENQUETE.png",
+    "sticker": "Enquete",
+    "opcoes": "Opções: Pneus e estepe ✅ / Só o combustível (resposta às 12h30)",
+    "codigo": "15/12-A1"
+   },
+   {
+    "hora": "12:30",
+    "arte": "conteudo/artes/2026-12-15/autoescola-caarapo-2-viagem-checklist.png",
+    "sticker": "Nenhum",
+    "opcoes": "",
+    "codigo": "15/12-A2"
+   }
+  ]
+ },
+ "autoescola-itaquirai": {
+  "nome": "Nova Alvorada Itaquiraí",
+  "para": "DYALOG_ITAQUIRAI",
+  "stories": [
+   {
+    "hora": "08:00",
+    "arte": "conteudo/artes/2026-12-15/autoescola-itaquirai-1-viagem-checar_ENQUETE.png",
+    "sticker": "Enquete",
+    "opcoes": "Opções: Pneus e estepe ✅ / Só o combustível (resposta às 12h30)",
+    "codigo": "15/12-A1"
+   },
+   {
+    "hora": "12:30",
+    "arte": "conteudo/artes/2026-12-15/autoescola-itaquirai-2-viagem-checklist.png",
+    "sticker": "Nenhum",
+    "opcoes": "",
+    "codigo": "15/12-A2"
+   }
+  ]
+ }
+}

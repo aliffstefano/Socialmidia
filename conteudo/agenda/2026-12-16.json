@@ -1,0 +1,63 @@
+{
+ "_aprovado": true,
+ "autoescola-eldorado": {
+  "nome": "Nova Alvorada Eldorado",
+  "para": "DYALOG_ELDORADO",
+  "stories": [
+   {
+    "hora": "08:00",
+    "arte": "conteudo/artes/2026-12-16/autoescola-eldorado-1-medo_SLIDER.png",
+    "sticker": "Slider",
+    "opcoes": "Slider 😱: Quanto medo você tem do trânsito?",
+    "codigo": "16/12-A1"
+   },
+   {
+    "hora": "12:30",
+    "arte": "conteudo/artes/2026-12-16/autoescola-eldorado-2-medo_CAIXINHA.png",
+    "sticker": "Caixinha de perguntas",
+    "opcoes": "Pergunta: O que te dá medo no volante?",
+    "codigo": "16/12-A2"
+   }
+  ]
+ },
+ "autoescola-caarapo": {
+  "nome": "Nova Alvorada Caarapó",
+  "para": "DYALOG_CAARAPO",
+  "stories": [
+   {
+    "hora": "08:00",
+    "arte": "conteudo/artes/2026-12-16/autoescola-caarapo-1-medo_SLIDER.png",
+    "sticker": "Slider",
+    "opcoes": "Slider 😱: Quanto medo você tem do trânsito?",
+    "codigo": "16/12-A1"
+   },
+   {
+    "hora": "12:30",
+    "arte": "conteudo/artes/2026-12-16/autoescola-caarapo-2-medo_CAIXINHA.png",
+    "sticker": "Caixinha de perguntas",
+    "opcoes": "Pergunta: O que te dá medo no volante?",
+    "codigo": "16/12-A2"
+   }
+  ]
+ },
+ "autoescola-itaquirai": {
+  "nome": "Nova Alvorada Itaquiraí",
+  "para": "DYALOG_ITAQUIRAI",
+  "stories": [
+   {
+    "hora": "08:00",
+    "arte": "conteudo/artes/2026-12-16/autoescola-itaquirai-1-medo_SLIDER.png",
+    "sticker": "Slider",
+    "opcoes": "Slider 😱: Quanto medo você tem do trânsito?",
+    "codigo": "16/12-A1"
+   },
+   {
+    "hora": "12:30",
+    "arte": "conteudo/artes/2026-12-16/autoescola-itaquirai-2-medo_CAIXINHA.png",
+    "sticker": "Caixinha de perguntas",
+    "opcoes": "Pergunta: O que te dá medo no volante?",
+    "codigo": "16/12-A2"
+   }
+  ]
+ }
+}

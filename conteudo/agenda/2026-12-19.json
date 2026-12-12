@@ -1,0 +1,66 @@
+{
+ "_aprovado": true,
+ "autoescola-eldorado": {
+  "nome": "Nova Alvorada Eldorado",
+  "para": "DYALOG_ELDORADO",
+  "stories": [
+   {
+    "hora": "10:00",
+    "arte": "conteudo/artes/2026-12-19/autoescola-eldorado-1-janeiro_ENQUETE.png",
+    "sticker": "Enquete",
+    "opcoes": "Opções: Bora! / Ainda pensando",
+    "codigo": "19/12-A1"
+   },
+   {
+    "hora": "19:00",
+    "arte": "conteudo/artes/2026-12-19/autoescola-eldorado-2-janeiro_LINK.png",
+    "sticker": "Link",
+    "opcoes": "Link: WhatsApp da unidade · Texto: Quero começar em janeiro",
+    "codigo": "19/12-A2"
+   }
+  ],
+  "obs": "Eldorado fechada no sábado: o robô posta, respostas na segunda."
+ },
+ "autoescola-caarapo": {
+  "nome": "Nova Alvorada Caarapó",
+  "para": "DYALOG_CAARAPO",
+  "stories": [
+   {
+    "hora": "10:00",
+    "arte": "conteudo/artes/2026-12-19/autoescola-caarapo-1-janeiro_ENQUETE.png",
+    "sticker": "Enquete",
+    "opcoes": "Opções: Bora! / Ainda pensando",
+    "codigo": "19/12-A1"
+   },
+   {
+    "hora": "19:00",
+    "arte": "conteudo/artes/2026-12-19/autoescola-caarapo-2-janeiro_LINK.png",
+    "sticker": "Link",
+    "opcoes": "Link: WhatsApp da unidade · Texto: Quero começar em janeiro",
+    "codigo": "19/12-A2"
+   }
+  ],
+  "obs": "Unidade aberta até 12h: mensagens da tarde respondidas na segunda."
+ },
+ "autoescola-itaquirai": {
+  "nome": "Nova Alvorada Itaquiraí",
+  "para": "DYALOG_ITAQUIRAI",
+  "stories": [
+   {
+    "hora": "10:00",
+    "arte": "conteudo/artes/2026-12-19/autoescola-itaquirai-1-janeiro_ENQUETE.png",
+    "sticker": "Enquete",
+    "opcoes": "Opções: Bora! / Ainda pensando",
+    "codigo": "19/12-A1"
+   },
+   {
+    "hora": "19:00",
+    "arte": "conteudo/artes/2026-12-19/autoescola-itaquirai-2-janeiro_LINK.png",
+    "sticker": "Link",
+    "opcoes": "Link: WhatsApp da unidade · Texto: Quero começar em janeiro",
+    "codigo": "19/12-A2"
+   }
+  ],
+  "obs": "Unidade aberta até 12h: mensagens da tarde respondidas na segunda."
+ }
+}
