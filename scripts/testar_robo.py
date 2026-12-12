@@ -1,6 +1,6 @@
 """Teste do robô de Stories SEM PUBLICAR: confere se o celular responde e se cada conta monta o story.
 
-Só usa /health e /story com dry_run=True (o mesmo ensaio que o postar_robo.py faz antes de publicar).
+Só usa /health e o ensaio conferir() do postar_robo.py (/story com dry_run=True, com as mesmas novas tentativas de posição).
 Nunca chama /story sem dry_run. Confere na Meta, antes e depois, que nenhum story novo apareceu.
 Não grava nada no repositório. Uso: python3 scripts/testar_robo.py
 """
@@ -33,10 +33,10 @@ def main():
         except Exception as e:
             antes = None; print(f"{perfil}: não consegui ler a Meta antes ({e})")
         pr.esperar_livre()
-        r = pr.chamar("/story", {"image_url": pr.RAW + arte, "stickers": st, "dry_run": True}, token)
-        ok = bool(r.get("ok"))
-        print(f"{perfil}: ensaio {'OK' if ok else 'FALHOU'}" + ("" if ok else f" ({r.get('error')})")
-              + (f" | caixas: {len(r.get('boxes') or [])}" if ok else ""))
+        # mesmo ensaio do robô de verdade (conferir: dry_run com novas tentativas de posição)
+        st2, erro = pr.conferir(arte, st, token)
+        ok = st2 is not None
+        print(f"{perfil}: ensaio {'OK' if ok else 'FALHOU'}" + ("" if ok else f" ({erro})"))
         time.sleep(20)
         try:
             depois = pr.no_ar(pr.CFG[perfil]["ig"])
