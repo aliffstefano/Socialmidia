@@ -482,5 +482,19 @@
   "status": "falhou",
   "quando": "2026-12-14 08:07",
   "motivo": "elemento não apareceu: id/done_button$"
+ },
+ "2026-12-14|autoescola-eldorado|conteudo/artes/2026-12-14/autoescola-eldorado-2-cnh-presente_LINK.png": {
+  "status": "publicado",
+  "quando": "2026-12-14 12:31"
+ },
+ "2026-12-14|autoescola-caarapo|conteudo/artes/2026-12-14/autoescola-caarapo-2-cnh-presente_LINK.png": {
+  "status": "falhou",
+  "quando": "2026-12-14 12:35",
+  "motivo": "não consegui posicionar o adesivo no y pedido"
+ },
+ "2026-12-14|autoescola-itaquirai|conteudo/artes/2026-12-14/autoescola-itaquirai-2-cnh-presente_LINK.png": {
+  "status": "falhou",
+  "quando": "2026-12-14 12:39",
+  "motivo": "não consegui posicionar o adesivo no y pedido"
  }
 }
