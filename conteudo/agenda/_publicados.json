@@ -469,5 +469,18 @@
   "status": "falhou",
   "quando": "2026-11-29 10:08",
   "motivo": "elemento não apareceu: id/done_button$"
+ },
+ "2026-12-14|autoescola-eldorado|conteudo/artes/2026-12-14/autoescola-eldorado-1-cnh-presente_ENQUETE.png": {
+  "status": "publicado",
+  "quando": "2026-12-14 08:02"
+ },
+ "2026-12-14|autoescola-caarapo|conteudo/artes/2026-12-14/autoescola-caarapo-1-cnh-presente_ENQUETE.png": {
+  "status": "publicado",
+  "quando": "2026-12-14 08:04"
+ },
+ "2026-12-14|autoescola-itaquirai|conteudo/artes/2026-12-14/autoescola-itaquirai-1-cnh-presente_ENQUETE.png": {
+  "status": "falhou",
+  "quando": "2026-12-14 08:07",
+  "motivo": "elemento não apareceu: id/done_button$"
  }
 }
