@@ -479,9 +479,9 @@
   "quando": "2026-12-14 08:04"
  },
  "2026-12-14|autoescola-itaquirai|conteudo/artes/2026-12-14/autoescola-itaquirai-1-cnh-presente_ENQUETE.png": {
-  "status": "falhou",
-  "quando": "2026-12-14 08:07",
-  "motivo": "elemento não apareceu: id/done_button$"
+  "status": "publicado",
+  "quando": "2026-12-14 13:54",
+  "obs": "repostado após correção da storyapi"
  },
  "2026-12-14|autoescola-eldorado|conteudo/artes/2026-12-14/autoescola-eldorado-2-cnh-presente_LINK.png": {
   "status": "publicado",
@@ -493,8 +493,8 @@
   "motivo": "não consegui posicionar o adesivo no y pedido"
  },
  "2026-12-14|autoescola-itaquirai|conteudo/artes/2026-12-14/autoescola-itaquirai-2-cnh-presente_LINK.png": {
-  "status": "falhou",
-  "quando": "2026-12-14 12:39",
-  "motivo": "não consegui posicionar o adesivo no y pedido"
+  "status": "publicado",
+  "quando": "2026-12-14 13:56",
+  "obs": "repostado após correção da storyapi"
  }
 }
