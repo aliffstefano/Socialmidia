@@ -498,9 +498,9 @@
   "obs": "repostado após correção da storyapi"
  },
  "2026-12-15|autoescola-eldorado|conteudo/artes/2026-12-15/autoescola-eldorado-1-viagem-checar_ENQUETE.png": {
-  "status": "falhou",
-  "quando": "2026-12-15 08:01",
-  "motivo": "não consegui trocar para a conta @cfcnovaalvoradaeldorado; story não publicado"
+  "status": "publicado",
+  "quando": "2026-12-15 10:17",
+  "obs": "repostado à mão pelo Claude (08:00 falhou na troca de conta)"
  },
  "2026-12-15|autoescola-caarapo|conteudo/artes/2026-12-15/autoescola-caarapo-1-viagem-checar_ENQUETE.png": {
   "status": "publicado",
