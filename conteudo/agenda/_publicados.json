@@ -496,5 +496,18 @@
   "status": "publicado",
   "quando": "2026-12-14 13:56",
   "obs": "repostado após correção da storyapi"
+ },
+ "2026-12-15|autoescola-eldorado|conteudo/artes/2026-12-15/autoescola-eldorado-1-viagem-checar_ENQUETE.png": {
+  "status": "falhou",
+  "quando": "2026-12-15 08:01",
+  "motivo": "não consegui trocar para a conta @cfcnovaalvoradaeldorado; story não publicado"
+ },
+ "2026-12-15|autoescola-caarapo|conteudo/artes/2026-12-15/autoescola-caarapo-1-viagem-checar_ENQUETE.png": {
+  "status": "publicado",
+  "quando": "2026-12-15 08:02"
+ },
+ "2026-12-15|autoescola-itaquirai|conteudo/artes/2026-12-15/autoescola-itaquirai-1-viagem-checar_ENQUETE.png": {
+  "status": "publicado",
+  "quando": "2026-12-15 08:04"
  }
 }
