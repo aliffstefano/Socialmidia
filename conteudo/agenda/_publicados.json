@@ -535,5 +535,20 @@
   "status": "falhou",
   "quando": "2026-12-16 08:04",
   "motivo": "o serviço disse ok, mas o story não apareceu na conta"
+ },
+ "2026-12-16|autoescola-eldorado|conteudo/artes/2026-12-16/autoescola-eldorado-2-medo_CAIXINHA.png": {
+  "status": "falhou",
+  "quando": "2026-12-16 12:31",
+  "motivo": "não consegui posicionar o adesivo no y pedido"
+ },
+ "2026-12-16|autoescola-caarapo|conteudo/artes/2026-12-16/autoescola-caarapo-2-medo_CAIXINHA.png": {
+  "status": "falhou",
+  "quando": "2026-12-16 12:32",
+  "motivo": "não consegui mover o adesivo para o y pedido"
+ },
+ "2026-12-16|autoescola-itaquirai|conteudo/artes/2026-12-16/autoescola-itaquirai-2-medo_CAIXINHA.png": {
+  "status": "falhou",
+  "quando": "2026-12-16 12:33",
+  "motivo": "não consegui posicionar o adesivo no y pedido"
  }
 }
