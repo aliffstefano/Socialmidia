@@ -521,5 +521,19 @@
  "2026-12-15|autoescola-itaquirai|conteudo/artes/2026-12-15/autoescola-itaquirai-2-viagem-checklist.png": {
   "status": "publicado",
   "quando": "2026-12-15 12:33"
+ },
+ "2026-12-16|autoescola-eldorado|conteudo/artes/2026-12-16/autoescola-eldorado-1-medo_SLIDER.png": {
+  "status": "publicado",
+  "quando": "2026-12-16 08:01"
+ },
+ "2026-12-16|autoescola-caarapo|conteudo/artes/2026-12-16/autoescola-caarapo-1-medo_SLIDER.png": {
+  "status": "falhou",
+  "quando": "2026-12-16 08:03",
+  "motivo": "elemento não apareceu: slider_sticker_question"
+ },
+ "2026-12-16|autoescola-itaquirai|conteudo/artes/2026-12-16/autoescola-itaquirai-1-medo_SLIDER.png": {
+  "status": "falhou",
+  "quando": "2026-12-16 08:04",
+  "motivo": "o serviço disse ok, mas o story não apareceu na conta"
  }
 }
