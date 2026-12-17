@@ -550,5 +550,18 @@
   "status": "falhou",
   "quando": "2026-12-16 12:33",
   "motivo": "não consegui posicionar o adesivo no y pedido"
+ },
+ "2026-12-17|autoescola-eldorado|conteudo/artes/2026-12-17/autoescola-eldorado-1-placa-retorno_ENQUETE.png": {
+  "status": "falhou",
+  "quando": "2026-12-17 08:01",
+  "motivo": "o serviço disse ok, mas o story não apareceu na conta"
+ },
+ "2026-12-17|autoescola-caarapo|conteudo/artes/2026-12-17/autoescola-caarapo-1-placa-retorno_ENQUETE.png": {
+  "status": "publicado",
+  "quando": "2026-12-17 08:06"
+ },
+ "2026-12-17|autoescola-itaquirai|conteudo/artes/2026-12-17/autoescola-itaquirai-1-placa-retorno_ENQUETE.png": {
+  "status": "publicado",
+  "quando": "2026-12-17 08:08"
  }
 }
