@@ -11,8 +11,8 @@ const CID = { eldorado: { n: 'Eldorado', zap: '(67) 99613-2269' }, caarapo: { n:
 const n = (num) => `<div class="n" data-in="0">${num}</div>`;
 const REELS = {
   '2027-seu-ano': [
-    ['Sinais de que dois mil e vinte e sete é o seu ano da CNH.',
-      `<div class="k" data-in="0">Autoescola Nova Alvorada · {C}</div><h1 class="g" data-in=".15">Sinais de que <em>2027</em> é o seu ano da CNH</h1>`],
+    ['Sinais de que dois mil e vinte e sete é o ano de você realizar o sonho da sua habilitação.',
+      `<div class="k" data-in="0">Autoescola Nova Alvorada · {C}</div><h1 class="m" data-in=".15">Sinais de que <em>2027</em> é o ano de você realizar o sonho da sua <em>habilitação</em></h1>`],
     ['Sinal um: você ainda pede carona pra ir no mercado.',
       `${n(1)}<div class="k" data-in=".05">Sinal 1</div><h1 data-in=".15">Você ainda pede <em>carona</em> pra ir no mercado.</h1>`],
     ['Sinal dois: você já sabe de cor o horário do ônibus.',
@@ -23,7 +23,7 @@ const REELS = {
       `${n(4)}<div class="k" data-in=".05">Sinal 4</div><h1 data-in=".15">Dá medo, mas a <em>vontade</em> é maior ainda.</h1>`],
     ['Se identificou? Então começa em janeiro com a gente. Chama no direct ou no WhatsApp! Autoescola Nova Alvorada, {c}.',
       `<div class="k" data-in="0">Se identificou?</div><h1 data-in=".15">Começa em <em>janeiro</em> com a gente.</h1>
-       <div class="sub" data-in=".8">Chama no direct ou no WhatsApp<br><b>{Z}</b></div><img class="logo" data-in="1.2" src="{LOGO}">`]],
+       <div class="sub c" data-in=".8">Chama no direct ou no WhatsApp<br><b>{Z}</b></div><img class="logo c" data-in="1.2" src="{LOGO}">`]],
 };
 const [id, cid, voz] = process.argv.slice(2);
 if (!REELS[id] || !CID[cid] || !['brian', 'matilda'].includes(voz)) { console.log('uso: <id> <cidade> <brian|matilda>', Object.keys(REELS)); process.exit(1); }
@@ -46,7 +46,7 @@ const html = `<!doctype html><html><head><meta charset="utf-8">
 *{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#121212;color:#fff;font-family:Montserrat,sans-serif}
 .cena{position:absolute;inset:0;padding:360px 120px 0 100px;display:none}.cena.b{background:#fff;color:#111}
 .k{font-weight:700;font-size:46px;opacity:.85}
-h1{font-weight:900;font-size:120px;line-height:1.14;letter-spacing:-2px;margin-top:30px}h1.g{font-size:128px}
+h1{font-weight:900;font-size:120px;line-height:1.14;letter-spacing:-2px;margin-top:30px}h1.g{font-size:128px}h1.m{font-size:104px}.sub.c{text-align:center}.logo.c{margin-left:auto;margin-right:auto}
 em{font-style:normal;text-decoration:underline;text-decoration-color:${RED};text-decoration-thickness:16px;text-underline-offset:16px;text-decoration-skip-ink:none}
 .sub{font-weight:600;font-size:54px;line-height:1.4;margin-top:70px}.sub b{font-weight:900}
 .n{position:absolute;right:60px;top:900px;font-weight:900;font-size:680px;line-height:1;color:${RED};opacity:.12}
