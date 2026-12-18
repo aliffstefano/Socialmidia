@@ -589,5 +589,18 @@
  "2026-12-18|autoescola-itaquirai|conteudo/artes/2026-12-18/autoescola-itaquirai-1-festa_ENQUETE.png": {
   "status": "publicado",
   "quando": "2026-12-18 09:01"
+ },
+ "2026-12-18|autoescola-eldorado|conteudo/artes/2026-12-18/autoescola-eldorado-2-lei-seca.png": {
+  "status": "falhou",
+  "quando": "2026-12-18 12:31",
+  "motivo": "o serviço disse ok, mas o story não apareceu na conta"
+ },
+ "2026-12-18|autoescola-caarapo|conteudo/artes/2026-12-18/autoescola-caarapo-2-lei-seca.png": {
+  "status": "publicado",
+  "quando": "2026-12-18 12:35"
+ },
+ "2026-12-18|autoescola-itaquirai|conteudo/artes/2026-12-18/autoescola-itaquirai-2-lei-seca.png": {
+  "status": "publicado",
+  "quando": "2026-12-18 12:36"
  }
 }
