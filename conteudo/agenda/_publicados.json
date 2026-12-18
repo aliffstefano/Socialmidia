@@ -585,5 +585,9 @@
   "status": "falhou",
   "quando": "2026-12-18 08:06",
   "motivo": "o serviço disse ok, mas o story não apareceu na conta"
+ },
+ "2026-12-18|autoescola-itaquirai|conteudo/artes/2026-12-18/autoescola-itaquirai-1-festa_ENQUETE.png": {
+  "status": "publicado",
+  "quando": "2026-12-18 09:01"
  }
 }
