@@ -1,11 +1,23 @@
 {
-    "_leia": "Vozes dos Reels das autoescolas alternam: Brian (homem) e Matilda (mulher), ElevenLabs eleven_v4. Pr\u00f3ximo Reel usa a outra voz.",
+    "_leia": "Vozes dos Reels das autoescolas alternam: Brian (homem) e Matilda (mulher), ElevenLabs eleven_v4. Próximo Reel usa a outra voz.",
     "ultimo": {
         "reel": "2027-seu-ano",
-        "cidade": "eldorado",
         "voz": "brian",
-        "data": "2026-12-18",
-        "teste": true
+        "data": "2026-12-18"
     },
-    "proxima_voz": "matilda"
+    "proxima_voz": "matilda",
+    "gerados": [
+        {
+            "reel": "checklist-estrada",
+            "voz": "brian"
+        },
+        {
+            "reel": "quiz-placas",
+            "voz": "matilda"
+        },
+        {
+            "reel": "2027-seu-ano",
+            "voz": "brian"
+        }
+    ]
 }
