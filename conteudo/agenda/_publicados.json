@@ -626,5 +626,18 @@
  "2026-12-19|autoescola-itaquirai|conteudo/artes/2026-12-19/autoescola-itaquirai-2-janeiro_LINK.png": {
   "status": "publicado",
   "quando": "2026-12-19 19:06"
+ },
+ "2026-12-20|autoescola-eldorado|conteudo/artes/2026-12-20/autoescola-eldorado-natal_SLIDER.png": {
+  "status": "falhou",
+  "quando": "2026-12-20 10:01",
+  "motivo": "o serviço disse ok, mas o story não apareceu na conta"
+ },
+ "2026-12-20|autoescola-caarapo|conteudo/artes/2026-12-20/autoescola-caarapo-natal_SLIDER.png": {
+  "status": "publicado",
+  "quando": "2026-12-20 10:06"
+ },
+ "2026-12-20|autoescola-itaquirai|conteudo/artes/2026-12-20/autoescola-itaquirai-natal_SLIDER.png": {
+  "status": "publicado",
+  "quando": "2026-12-20 10:08"
  }
 }
