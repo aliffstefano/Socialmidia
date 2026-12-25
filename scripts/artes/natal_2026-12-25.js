@@ -26,7 +26,7 @@ const ENG='#0f3b40', CI='#2a1b8f', ciLogo=`<img class="logo" style="height:150px
 const CID={eldorado:{n:'Eldorado',var:'DYALOG_ELDORADO'},caarapo:{n:'Caarapó',var:'DYALOG_CAARAPO'},itaquirai:{n:'Itaquiraí',var:'DYALOG_ITAQUIRAI'}};
 const NA=[
  ['1-natal_SLIDER','preto','09:00','Slider','Slider 🔥: Pronto pra dirigir em 2027?',c=>({k:`Nova Alvorada · ${CID[c].n}`,h:'Feliz <em>Natal</em>! 🎄',sub:'Obrigado por estar com a gente em 2026. Que 2027 venha com a sua CNH na mão.'})],
- ['2-volta-ceia_ENQUETE','branco','18:00','Enquete','Pergunta: Já combinou? · Opções: Já combinamos ✅ / Vamos de carona',c=>({k:'Natal com festa? 🎉',h:'Combina <em>antes</em> quem volta dirigindo.',sub:'Se beber, não dirija. Quem dirige fica no refri.'})]];
+ ['2-volta-ceia_ENQUETE','branco','17:00','Enquete','Pergunta: Já combinou? · Opções: Já combinamos ✅ / Vamos de carona',c=>({k:'Natal com festa? 🎉',h:'Combina <em>antes</em> quem volta dirigindo.',sub:'Se beber, não dirija. Quem dirige fica no refri.'})]];
 const ENGS=[['eng-natal_SLIDER','09:00','Slider','Slider 😍: Quanto você quer construir em 2027?',{k:'Eng. Civil · CREA-MS 68001',h:'Feliz <em>Natal</em>! 🎄',sub:'Que 2027 seja o ano da sua casa sair do papel.'}]];
 const CIS=[['cfcint-natal_ENQUETE','09:00','Enquete','Pergunta: Sua meta pra 2027? · Opções: Mais matrículas / Menos faltas',{k:'CFC Inteligente',h:'Feliz <em>Natal</em>, dono de CFC! 🎄',sub:'Que 2027 seja de agenda cheia e financeiro em dia.'}]];
 const STK={'1-natal_SLIDER.png':[{type:'slider',question:'Pronto pra dirigir em 2027?',emoji:'🔥'}],
