@@ -643,5 +643,9 @@
  "2026-12-25|eng.aliff|eng-natal-marketing_story": {
   "status": "publicado",
   "quando": "2026-12-25 manual-pedido-Aliff"
+ },
+ "2026-12-25|autoescola-caarapo|natal-marketing": {
+  "status": "publicado",
+  "quando": "2026-12-25 manual-pedido-Aliff"
  }
 }
