@@ -613,5 +613,39 @@
    ]
   }
  ],
- "2-placa-retorno-resposta.png": []
+ "2-placa-retorno-resposta.png": [],
+ "1-natal_SLIDER.png": [
+  {
+   "type": "slider",
+   "question": "Pronto pra dirigir em 2027?",
+   "emoji": "🔥"
+  }
+ ],
+ "2-volta-ceia_ENQUETE.png": [
+  {
+   "type": "poll",
+   "question": "Já combinou?",
+   "options": [
+    "Já combinamos ✅",
+    "Vamos de carona"
+   ]
+  }
+ ],
+ "eng-natal_SLIDER.png": [
+  {
+   "type": "slider",
+   "question": "Quanto você quer construir em 2027?",
+   "emoji": "😍"
+  }
+ ],
+ "cfcint-natal_ENQUETE.png": [
+  {
+   "type": "poll",
+   "question": "Sua meta pra 2027?",
+   "options": [
+    "Mais matrículas",
+    "Menos faltas"
+   ]
+  }
+ ]
 }

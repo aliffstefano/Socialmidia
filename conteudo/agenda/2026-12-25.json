@@ -1,0 +1,92 @@
+{
+ "_aprovado": false,
+ "autoescola-eldorado": {
+  "nome": "Nova Alvorada Eldorado",
+  "para": "DYALOG_ELDORADO",
+  "stories": [
+   {
+    "hora": "09:00",
+    "arte": "conteudo/artes/2026-12-25/autoescola-eldorado-1-natal_SLIDER.png",
+    "sticker": "Slider",
+    "opcoes": "Slider 🔥: Pronto pra dirigir em 2027?",
+    "codigo": "25/12-A1"
+   },
+   {
+    "hora": "18:00",
+    "arte": "conteudo/artes/2026-12-25/autoescola-eldorado-2-volta-ceia_ENQUETE.png",
+    "sticker": "Enquete",
+    "opcoes": "Pergunta: Já combinou? · Opções: Já combinamos ✅ / Vamos de carona",
+    "codigo": "25/12-A2"
+   }
+  ],
+  "obs": "Feriado de Natal: respostas no próximo dia de atendimento."
+ },
+ "autoescola-caarapo": {
+  "nome": "Nova Alvorada Caarapó",
+  "para": "DYALOG_CAARAPO",
+  "stories": [
+   {
+    "hora": "09:00",
+    "arte": "conteudo/artes/2026-12-25/autoescola-caarapo-1-natal_SLIDER.png",
+    "sticker": "Slider",
+    "opcoes": "Slider 🔥: Pronto pra dirigir em 2027?",
+    "codigo": "25/12-A1"
+   },
+   {
+    "hora": "18:00",
+    "arte": "conteudo/artes/2026-12-25/autoescola-caarapo-2-volta-ceia_ENQUETE.png",
+    "sticker": "Enquete",
+    "opcoes": "Pergunta: Já combinou? · Opções: Já combinamos ✅ / Vamos de carona",
+    "codigo": "25/12-A2"
+   }
+  ],
+  "obs": "Feriado de Natal: respostas no próximo dia de atendimento."
+ },
+ "autoescola-itaquirai": {
+  "nome": "Nova Alvorada Itaquiraí",
+  "para": "DYALOG_ITAQUIRAI",
+  "stories": [
+   {
+    "hora": "09:00",
+    "arte": "conteudo/artes/2026-12-25/autoescola-itaquirai-1-natal_SLIDER.png",
+    "sticker": "Slider",
+    "opcoes": "Slider 🔥: Pronto pra dirigir em 2027?",
+    "codigo": "25/12-A1"
+   },
+   {
+    "hora": "18:00",
+    "arte": "conteudo/artes/2026-12-25/autoescola-itaquirai-2-volta-ceia_ENQUETE.png",
+    "sticker": "Enquete",
+    "opcoes": "Pergunta: Já combinou? · Opções: Já combinamos ✅ / Vamos de carona",
+    "codigo": "25/12-A2"
+   }
+  ],
+  "obs": "Feriado de Natal: respostas no próximo dia de atendimento."
+ },
+ "eng.aliff": {
+  "nome": "@eng.aliff",
+  "para": "DYALOG_NUMERO",
+  "stories": [
+   {
+    "hora": "09:00",
+    "arte": "conteudo/artes/2026-12-25/eng-natal_SLIDER.png",
+    "sticker": "Slider",
+    "opcoes": "Slider 😍: Quanto você quer construir em 2027?",
+    "codigo": "25/12-E1"
+   }
+  ]
+ },
+ "cfcinteligente": {
+  "nome": "@cfcinteligente",
+  "para": "DYALOG_NUMERO",
+  "stories": [
+   {
+    "hora": "09:00",
+    "arte": "conteudo/artes/2026-12-25/cfcint-natal_ENQUETE.png",
+    "sticker": "Enquete",
+    "opcoes": "Pergunta: Sua meta pra 2027? · Opções: Mais matrículas / Menos faltas",
+    "codigo": "25/12-C1"
+   }
+  ]
+ }
+}
