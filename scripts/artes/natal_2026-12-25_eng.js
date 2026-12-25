@@ -27,7 +27,7 @@ body{font-family:Montserrat,sans-serif;background:radial-gradient(ellipse at 50%
 .ass div{text-align:left}.ass strong{display:block;font-weight:900;font-size:${c.f4}px;color:${AZUL}}.ass span{font-weight:700;font-size:${c.f4*.62}px;color:${VERDE}}
 .w{position:absolute;left:80px;right:80px;top:${c.top}px}
 </style></head><body>${guirlanda(W,false)}${guirlanda(W,true)}
-<div class="w"><div class="top">O Engenheiro Aliff Stéfano<br>deseja a todos um</div>
+<div class="w">
 <div class="fn"><b>Feliz</b><b>Natal</b><i>Natal</i></div>
 <div class="j">Que o nascimento de Jesus traga paz e esperança para o seu lar. 🙏</div>
 <div class="t">Obrigado pela confiança em 2026. Que 2027 seja de casa nova, obra boa e família reunida.</div>
@@ -35,8 +35,8 @@ body{font-family:Montserrat,sans-serif;background:radial-gradient(ellipse at 50%
 </body></html>`;
 (async()=>{const b=await chromium.launch();
  for(const [nome,W,H,c] of [
-  ['eng-natal-marketing_story.png',1080,1920,{top:330,f1:44,m:36,fz:250,f2:44,m2:56,f3:38,m3:70,ft:170,f4:44}],
-  ['eng-natal-particular.png',1080,1350,{top:250,f1:36,m:14,fz:180,f2:36,m2:34,f3:31,m3:36,ft:130,f4:38}]]){
+  ['eng-natal-marketing_story.png',1080,1920,{top:430,f1:44,m:0,fz:260,f2:44,m2:56,f3:38,m3:70,ft:170,f4:44}],
+  ['eng-natal-particular.png',1080,1350,{top:270,f1:36,m:0,fz:200,f2:36,m2:34,f3:31,m3:36,ft:130,f4:38}]]){
   const p=await b.newPage({viewport:{width:W,height:H}});await p.setContent(page(W,H,c),{waitUntil:'networkidle'});await p.evaluate(()=>document.fonts.ready);
   await p.screenshot({path:path.join(OUT,nome)});await p.close();console.log(nome);}
  await b.close();})();
