@@ -1,5 +1,5 @@
 {
- "_aprovado": true,
+ "_aprovado": false,
  "autoescola-eldorado": {
   "nome": "Nova Alvorada Eldorado",
   "para": "DYALOG_ELDORADO",
@@ -19,7 +19,8 @@
     "codigo": "25/12-A2"
    }
   ],
-  "obs": "Feriado de Natal: respostas no próximo dia de atendimento."
+  "obs": "Feriado de Natal: respostas no próximo dia de atendimento.",
+  "aprovado": false
  },
  "autoescola-caarapo": {
   "nome": "Nova Alvorada Caarapó",
@@ -40,7 +41,8 @@
     "codigo": "25/12-A2"
    }
   ],
-  "obs": "Feriado de Natal: respostas no próximo dia de atendimento."
+  "obs": "Feriado de Natal: respostas no próximo dia de atendimento.",
+  "aprovado": false
  },
  "autoescola-itaquirai": {
   "nome": "Nova Alvorada Itaquiraí",
@@ -61,7 +63,8 @@
     "codigo": "25/12-A2"
    }
   ],
-  "obs": "Feriado de Natal: respostas no próximo dia de atendimento."
+  "obs": "Feriado de Natal: respostas no próximo dia de atendimento.",
+  "aprovado": false
  },
  "eng.aliff": {
   "nome": "@eng.aliff",
@@ -74,7 +77,8 @@
     "opcoes": "Slider 😍: Quanto você quer construir em 2027?",
     "codigo": "25/12-E1"
    }
-  ]
+  ],
+  "aprovado": false
  },
  "cfcinteligente": {
   "nome": "@cfcinteligente",
@@ -87,6 +91,8 @@
     "opcoes": "Pergunta: Sua meta pra 2027? · Opções: Mais matrículas / Menos faltas",
     "codigo": "25/12-C1"
    }
-  ]
- }
+  ],
+  "aprovado": false
+ },
+ "_obs": "Cancelado pelo Aliff em 25/12 09h: o marketing já postou o Natal. Não publicar."
 }
