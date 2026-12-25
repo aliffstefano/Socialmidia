@@ -13,7 +13,7 @@ em{font-style:normal;text-decoration:underline;text-decoration-color:${RED};text
 </style></head><body>
 <svg style="position:absolute;right:-60px;bottom:300px;opacity:.18" width="420" height="520" viewBox="0 0 100 124"><path d="M50 8 L80 48 H64 L88 80 H68 L94 110 H6 L32 80 H12 L36 48 H20 Z" fill="${RED}"/><rect x="43" y="110" width="14" height="14" fill="${RED}"/></svg>
 <div class="w"><div class="k">25 de dezembro</div><h1>Feliz <em>Natal</em>! 🎄</h1>
-<div class="sub"><span>2026 foi de muito trabalho: as três unidades da autoescola, os projetos da engenharia e o CFC Inteligente nascendo.</span><br><br><b>Obrigado a quem caminhou comigo.</b></div></div>
+<div class="sub"><b>Hoje celebramos o nascimento de Jesus, o verdadeiro motivo do Natal. 🙏</b><br><br><span>2026 foi de muito trabalho: as três unidades da autoescola, os projetos da engenharia e o CFC Inteligente nascendo.</span><br><br><b>Obrigado a quem caminhou comigo.</b></div></div>
 <div class="ass">Aliff Stéfano</div></body></html>`;
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});
  await p.setContent(html,{waitUntil:'networkidle'});await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:out});await b.close();console.log(out);})();
