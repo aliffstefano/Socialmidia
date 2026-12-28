@@ -1,0 +1,28 @@
+{
+  "titulo": "o-dia-da-prova",
+  "_leia": "Beto (instrutor) fala com Brian, Júlia (aluna) com Matilda. 'tela' é a legenda na tela; 'fala' é o que a voz diz ({cidade} vira o nome da unidade). Sem baliza: a prova prática atual é o percurso na rua.",
+  "cenas": [
+    {"falante": "julia", "voz": "matilda", "base": 5.0,
+     "tela": "Hoje é a prova... e se eu esquecer a seta numa conversão?",
+     "fala": "Hoje é a prova... e se eu esquecer a seta numa conversão?"},
+    {"falante": "beto", "voz": "brian", "base": 6.5,
+     "tela": "Calma, Júlia! A prova é dirigir na rua, e isso você faz comigo toda semana.",
+     "fala": "Calma, Júlia! A prova é dirigir na rua, e isso você faz comigo toda semana."},
+    {"falante": "julia", "voz": "matilda", "base": 6.0,
+     "tela": "Retrovisor, seta, conversão à direita... devagar...",
+     "fala": "Retrovisor, seta, conversão à direita... devagar..."},
+    {"falante": "beto", "voz": "brian", "base": 6.0,
+     "tela": "Isso! Viu a faixa de pedestre e parou certinho. Você manda nesse carro.",
+     "fala": "Isso! Viu a faixa de pedestre e parou certinho. Você manda nesse carro."},
+    {"falante": "julia", "voz": "matilda", "base": 5.5,
+     "tela": "Respira, Júlia... é só dirigir como no treino.",
+     "fala": "Respira, Júlia... é só dirigir como no treino."},
+    {"falante": "julia", "voz": "matilda", "base": 6.5,
+     "tela": "PASSEI!!! Eu passei, Beto!",
+     "fala": "Passei! Eu passei, Beto!"},
+    {"falante": "beto", "voz": "brian", "base": 6.0,
+     "tela": "",
+     "fala": "Quer ser o próximo? Chama no direct! Autoescola Nova Alvorada, {cidade}."}
+  ],
+  "legenda": "O dia da prova chegou e o coração da Júlia disparou 😅\n\nA prova prática é dirigir na rua: seta, retrovisor, conversão, faixa de pedestre. Quem treina com calma chega tranquilo.\n\nQuer ser o próximo aprovado? Chama no direct! 🚗\n\n#autoescola #cnh #primeirahabilitacao #provapratica #{cidade_tag}"
+}
