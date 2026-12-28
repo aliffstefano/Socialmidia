@@ -32,7 +32,7 @@ const REELS = {
   'checklist-estrada': [
     ['Vai pegar estrada no fim de ano? Antes de viajar, confere essas cinco coisas.',
       `<div class="k" data-in="0">Autoescola Nova Alvorada · {C}</div><h1 class="g" data-in=".15">Vai pegar <em>estrada</em> no fim de ano?</h1><div class="sub" data-in=".8">Confere essas 5 coisas antes. 🚗</div>`],
-    ['Um: pneus e estepe. Calibra com o pneu frio, na pressão do manual.',
+    ['Número um: pi-néus e estepe. Calibra com o pi-néu frio, na pressão do manual.',
       `${n(1)}<div class="k" data-in=".05">1 de 5</div><h1 data-in=".15">Pneus e <em>estepe</em></h1><div class="sub" data-in=".8">Calibra com o pneu frio, na pressão do manual.</div>`],
     ['Dois: freio. Pedal mole ou barulho estranho? Revisa antes de sair.',
       `${n(2)}<div class="k" data-in=".05">2 de 5</div><h1 data-in=".15"><em>Freio</em></h1><div class="sub" data-in=".8">Pedal mole ou barulho estranho? Revisa antes de sair.</div>`],
@@ -40,7 +40,7 @@ const REELS = {
       `${n(3)}<div class="k" data-in=".05">3 de 5</div><h1 data-in=".15">Luzes e <em>palhetas</em></h1><div class="sub" data-in=".8">Farol, seta, luz de freio e limpador funcionando.</div>`],
     ['Quatro: óleo e água. Confere o nível com o motor frio.',
       `${n(4)}<div class="k" data-in=".05">4 de 5</div><h1 data-in=".15">Óleo e <em>água</em></h1><div class="sub" data-in=".8">Confere o nível com o motor frio.</div>`],
-    ['Cinco: documentos. CNH e documento do carro, físicos ou digitais.',
+    ['Cinco: documentos. Cê ene agá e documento do carro, físicos ou digitais.',
       `${n(5)}<div class="k" data-in=".05">5 de 5</div><h1 data-in=".15"><em>Documentos</em></h1><div class="sub" data-in=".8">CNH e documento do carro, físicos ou digitais.</div>`],
     ['Boa viagem, e cinto pra todo mundo! Salva esse vídeo e manda pra quem vai pegar estrada. Autoescola Nova Alvorada, {c}.',
       `<div class="k" data-in="0">Boa viagem!</div><h1 data-in=".15"><em>Cinto</em> pra todo mundo.</h1>
