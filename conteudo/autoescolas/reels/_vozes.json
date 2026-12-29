@@ -19,5 +19,9 @@
             "reel": "2027-seu-ano",
             "voz": "brian"
         }
+    ],
+    "_regras_proximos": [
+        "Fechamento padrão por unidade, narrado uma vez por voz e reaproveitado em todos os Reels: 'Autoescola Nova Alvorada, <cidade>. Chama no WhatsApp: <número falado>.' (pedido do Aliff em 29/12/2026).",
+        "Pronúncia: escrever 'número um' (não 'um' sozinho), 'pi-néus', 'cê ene agá', 'hetrovizor' na fala; conferir pela transcrição."
     ]
 }
