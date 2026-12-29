@@ -257,14 +257,14 @@ def bg_carro():
 
 
 def fg_carro():
-    """Painel e volante na frente (motorista à esquerda, como no Brasil)."""
+    """Painel e volante na frente (volante do lado da Júlia, à direita da imagem)."""
     s = f'<path d="M -20,1460 Q 540,1380 1100,1460 L 1100,{H} L -20,{H} Z" fill="#2b2d42"/>'
     s += f'<path d="M -20,1460 Q 540,1380 1100,1460" fill="none" stroke="#495057" stroke-width="18"/>'
     s += f'<rect x="440" y="1500" width="200" height="120" rx="20" fill="#495057"/>'
-    s += f'<circle cx="290" cy="1400" r="190" fill="none" stroke="{INK}" stroke-width="58"/>'
-    s += f'<circle cx="290" cy="1400" r="190" fill="none" stroke="#212529" stroke-width="40"/>'
-    s += f'<path d="M 100,1410 L 480,1410 M 290,1400 L 290,1590" stroke="#212529" stroke-width="34"/>'
-    s += f'<circle cx="290" cy="1405" r="55" fill="#343a40" stroke="{INK}" stroke-width="6"/>'
+    s += f'<circle cx="790" cy="1400" r="190" fill="none" stroke="{INK}" stroke-width="58"/>'
+    s += f'<circle cx="790" cy="1400" r="190" fill="none" stroke="#212529" stroke-width="40"/>'
+    s += f'<path d="M 600,1410 L 980,1410 M 790,1400 L 790,1590" stroke="#212529" stroke-width="34"/>'
+    s += f'<circle cx="790" cy="1405" r="55" fill="#343a40" stroke="{INK}" stroke-width="6"/>'
     # retrovisor
     s += f'<rect x="440" y="120" width="200" height="70" rx="20" fill="#adb5bd" stroke="{INK}" stroke-width="{SW}"/>'
     s += f'<rect x="530" y="60" width="20" height="62" fill="{INK}"/>'
@@ -273,7 +273,7 @@ def fg_carro():
 
 def hands_on_wheel():
     c = CAST["julia"]
-    return hand(100, 1380, c) + hand(480, 1380, c)
+    return hand(600, 1380, c) + hand(980, 1380, c)
 
 
 def bg_prova():
@@ -389,13 +389,13 @@ CENAS = [
          + character("beto", "explicando", "rindo", 330, 1500, 0.95),
          fala=("beto", "Calma, Júlia! A prova é dirigir na rua, e isso você faz comigo toda semana.")),
     dict(n=3, t="11–18s", bg=bg_carro(),
-         body=lambda: character("beto", "passageiro", "confiante", 790, 1760, 0.9, legs=False)
-         + character("julia", "dirigindo", "concentrado", 290, 1760, 0.9, legs=False)
+         body=lambda: character("beto", "passageiro", "confiante", 290, 1760, 0.9, legs=False)
+         + character("julia", "dirigindo", "concentrado", 790, 1760, 0.9, legs=False)
          + fg_carro() + hands_on_wheel(),
          fala=("julia", "Retrovisor, seta, conversão à direita... devagar...")),
     dict(n=4, t="18–23s", bg=bg_carro(),
-         body=lambda: character("beto", "passageiro", "rindo", 790, 1760, 0.9, legs=False)
-         + character("julia", "dirigindo", "confiante", 290, 1760, 0.9, legs=False)
+         body=lambda: character("beto", "passageiro", "rindo", 290, 1760, 0.9, legs=False)
+         + character("julia", "dirigindo", "confiante", 790, 1760, 0.9, legs=False)
          + fg_carro() + hands_on_wheel(),
          fala=("beto", "Isso! Viu a faixa de pedestre e parou certinho. Você manda nesse carro.")),
     dict(n=5, t="23–29s", bg=bg_prova(),

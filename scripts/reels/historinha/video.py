@@ -71,8 +71,8 @@ def s2(t, d):
 
 def car(t, beto_expr, julia_expr):
     vib = 3 * math.sin(t * 28)
-    people = (ch("beto", "passageiro", beto_expr, 790, 1760 + vib, 0.9, legs=False)
-              + ch("julia", "dirigindo", julia_expr, 290, 1760 + vib, 0.9, legs=False))
+    people = (ch("beto", "passageiro", beto_expr, 290, 1760 + vib, 0.9, legs=False)
+              + ch("julia", "dirigindo", julia_expr, 790, 1760 + vib, 0.9, legs=False))
     return f'<g transform="translate(0,{vib:.1f})">{gen.bg_carro()}</g>' + people + gen.fg_carro() + gen.hands_on_wheel()
 
 
