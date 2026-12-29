@@ -9,6 +9,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.environ.get("HIST_RAIZ", os.path.join(AQUI, "..", "..", ".."))
 OUT = os.environ.get("HIST_SAIDA", os.path.join(RAIZ, "conteudo", "autoescolas", "reels", "historinha-o-dia-da-prova"))
 CIDADES = {"eldorado": "Eldorado", "itaquirai": "Itaquiraí", "caarapo": "Caarapó"}
+CIDADE = "eldorado"  # unidade da logo nos cenários (quadro, vidro e porta do carro); video.py troca
 RED = "#C00204"
 
 
@@ -216,6 +217,8 @@ def bg_sala():
     s += f'<path d="M 235,260 V 640 M 70,450 H 400" stroke="{INK}" stroke-width="{SW}"/>'
     # quadro com placas
     s += f'<rect x="520" y="230" width="490" height="420" rx="16" fill="#fff" stroke="{INK}" stroke-width="{SW}"/>'
+    s += logo(CIDADE, 765, 250, 360, "orig")  # logo da unidade no alto do quadro (a cabeça da Júlia não tampa)
+    s += '<g transform="translate(0,215)">'
     s += (f'<polygon points="600,300 640,284 680,300 696,340 680,380 640,396 600,380 584,340" '
           f'fill="#e63946" stroke="{INK}" stroke-width="5"/><text x="640" y="352" font-family="{FONT}" '
           f'font-weight="bold" font-size="28" fill="#fff" text-anchor="middle">PARE</text>')
@@ -225,10 +228,7 @@ def bg_sala():
     s += (f'<polygon points="930,284 990,390 870,390" fill="#ffd166" stroke="{INK}" stroke-width="6" '
           f'stroke-linejoin="round"/><text x="930" y="378" font-family="{FONT}" font-weight="bold" '
           f'font-size="56" fill="{INK}" text-anchor="middle">!</text>')
-    s += (f'<text x="765" y="480" font-family="{FONT}" font-weight="bold" font-size="40" fill="{INK}" '
-          f'text-anchor="middle">LEGISLAÇÃO</text><rect x="580" y="510" width="370" height="14" rx="7" '
-          f'fill="#ced4da"/><rect x="580" y="545" width="280" height="14" rx="7" fill="#ced4da"/>'
-          f'<rect x="580" y="580" width="320" height="14" rx="7" fill="#ced4da"/>')
+    s += '</g>'
     # balcão e planta
     s += f'<rect x="760" y="1080" width="320" height="300" fill="#e9c46a" stroke="{INK}" stroke-width="{SW}"/>'
     s += f'<rect x="740" y="1050" width="360" height="40" rx="8" fill="#f4a261" stroke="{INK}" stroke-width="{SW}"/>'
@@ -253,6 +253,9 @@ def bg_carro():
         s += f'<rect x="{cx - 150}" y="760" width="300" height="700" rx="70" fill="#5c677d" stroke="{INK}" stroke-width="{SW}"/>'
         s += f'<rect x="{cx - 85}" y="610" width="170" height="130" rx="40" fill="#5c677d" stroke="{INK}" stroke-width="{SW}"/>'
         s += f'<rect x="{cx - 14}" y="730" width="28" height="40" fill="#adb5bd" stroke="{INK}" stroke-width="5"/>'
+    # adesivo da autoescola no vidro
+    s += f'<rect x="200" y="285" width="230" height="150" rx="18" fill="#fff" stroke="{INK}" stroke-width="5"/>'
+    s += logo(CIDADE, 315, 290, 230, "orig")
     return s
 
 
@@ -313,6 +316,7 @@ def car_side(x, y, s_=1.0):
     s += f'<rect x="200" y="-320" width="260" height="60" rx="8" fill="#ffd166" stroke="{INK}" stroke-width="6"/>'
     s += (f'<text x="330" y="-279" font-family="{FONT}" font-weight="bold" font-size="30" fill="{INK}" '
           f'text-anchor="middle">AUTO ESCOLA</text>')
+    s += logo(CIDADE, 330, -158, 250, "orig")  # logo na porta
     for wx in (140, 520):
         s += f'<circle cx="{wx}" cy="0" r="62" fill="#343a40" stroke="{INK}" stroke-width="{SW}"/>'
         s += f'<circle cx="{wx}" cy="0" r="26" fill="#adb5bd"/>'

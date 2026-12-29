@@ -129,6 +129,7 @@ def main():
     ap.add_argument("--saida", default=None)
     a = ap.parse_args()
     CFG.update(cidade=a.cidade, legenda=not a.sem_legenda)
+    gen.CIDADE = a.cidade
 
     audio_dir = os.path.join(gen.OUT, f"audio-{a.cidade}")
     falas = json.load(open(os.path.join(audio_dir, "duracoes.json"))) if a.voz else None
