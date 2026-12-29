@@ -18,7 +18,7 @@ const REELS = {
   '2027-seu-ano': [
     ['Sinais de que dois mil e vinte e sete é o ano de você realizar o sonho da sua habilitação.',
       `<div class="k" data-in="0">Autoescola Nova Alvorada · {C}</div><h1 class="m" data-in=".15">Sinais de que <em>2027</em> é o ano de você realizar o sonho da sua <em>habilitação</em></h1>`],
-    ['Sinal um: você ainda pede carona pra ir no mercado.',
+    ['Sinal número um: você ainda pede carona pra ir no mercado.',
       `${n(1)}<div class="k" data-in=".05">Sinal 1</div><h1 data-in=".15">Você ainda pede <em>carona</em> pra ir no mercado.</h1>`],
     ['Sinal dois: você já sabe de cor o horário do ônibus.',
       `${n(2)}<div class="k" data-in=".05">Sinal 2</div><h1 data-in=".15">Você já sabe de cor o horário do <em>ônibus</em>.</h1>`],
@@ -48,7 +48,7 @@ const REELS = {
   'quiz-placas': [
     ['Quiz de placas! Será que você acerta as três? Valendo!',
       `<div class="k" data-in="0">Autoescola Nova Alvorada · {C}</div><h1 class="g" data-in=".15">Quiz de <em>placas</em> 🚦</h1><div class="sub" data-in=".8">Será que você acerta as 3?</div>`],
-    ['Placa um. O que essa placa manda fazer? Pensa aí!',
+    ['Placa número um. O que essa placa manda fazer? Pensa aí!',
       `<div class="k" data-in="0">Placa 1</div><h1 class="m" data-in=".1">O que essa placa manda fazer?</h1>${placa(PARE)}${CD}`, 5],
     ['Parada obrigatória! Para o carro totalmente, olha, e só segue com a via livre.',
       `<div class="k" data-in="0">Resposta 1</div><h1 data-in=".1"><em>Parada obrigatória</em></h1><div class="sub" data-in=".7">Para totalmente, olha e só segue com a via livre.</div>${placa(PARE, 'p')}`],
