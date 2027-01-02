@@ -1,0 +1,63 @@
+{
+ "_aprovado": false,
+ "autoescola-eldorado": {
+  "nome": "Nova Alvorada Eldorado",
+  "para": "DYALOG_ELDORADO",
+  "stories": [
+   {
+    "hora": "08:00",
+    "arte": "conteudo/artes/2027-01-07/autoescola-eldorado-1-pronto-2027_SLIDER.png",
+    "sticker": "Slider",
+    "opcoes": "Slider 🔥: Quão pronto você está?",
+    "codigo": "07/01-A1"
+   },
+   {
+    "hora": "12:30",
+    "arte": "conteudo/artes/2027-01-07/autoescola-eldorado-2-falta-comecar_CAIXINHA.png",
+    "sticker": "Caixinha de perguntas",
+    "opcoes": "Pergunta: O que falta pra você começar?",
+    "codigo": "07/01-A2"
+   }
+  ]
+ },
+ "autoescola-caarapo": {
+  "nome": "Nova Alvorada Caarapó",
+  "para": "DYALOG_CAARAPO",
+  "stories": [
+   {
+    "hora": "08:00",
+    "arte": "conteudo/artes/2027-01-07/autoescola-caarapo-1-pronto-2027_SLIDER.png",
+    "sticker": "Slider",
+    "opcoes": "Slider 🔥: Quão pronto você está?",
+    "codigo": "07/01-A1"
+   },
+   {
+    "hora": "12:30",
+    "arte": "conteudo/artes/2027-01-07/autoescola-caarapo-2-falta-comecar_CAIXINHA.png",
+    "sticker": "Caixinha de perguntas",
+    "opcoes": "Pergunta: O que falta pra você começar?",
+    "codigo": "07/01-A2"
+   }
+  ]
+ },
+ "autoescola-itaquirai": {
+  "nome": "Nova Alvorada Itaquiraí",
+  "para": "DYALOG_ITAQUIRAI",
+  "stories": [
+   {
+    "hora": "08:00",
+    "arte": "conteudo/artes/2027-01-07/autoescola-itaquirai-1-pronto-2027_SLIDER.png",
+    "sticker": "Slider",
+    "opcoes": "Slider 🔥: Quão pronto você está?",
+    "codigo": "07/01-A1"
+   },
+   {
+    "hora": "12:30",
+    "arte": "conteudo/artes/2027-01-07/autoescola-itaquirai-2-falta-comecar_CAIXINHA.png",
+    "sticker": "Caixinha de perguntas",
+    "opcoes": "Pergunta: O que falta pra você começar?",
+    "codigo": "07/01-A2"
+   }
+  ]
+ }
+}

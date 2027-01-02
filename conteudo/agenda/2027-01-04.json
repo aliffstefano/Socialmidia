@@ -1,0 +1,64 @@
+{
+ "_aprovado": false,
+ "_obs": "Reel sugerido (não entra no robô sem ok do Aliff): historinha \"O dia da prova\", versão de cada unidade, às 18h.",
+ "autoescola-eldorado": {
+  "nome": "Nova Alvorada Eldorado",
+  "para": "DYALOG_ELDORADO",
+  "stories": [
+   {
+    "hora": "08:00",
+    "arte": "conteudo/artes/2027-01-04/autoescola-eldorado-1-meta-2027_ENQUETE.png",
+    "sticker": "Enquete",
+    "opcoes": "Opções: Tá na lista! / Ainda não",
+    "codigo": "04/01-A1"
+   },
+   {
+    "hora": "12:30",
+    "arte": "conteudo/artes/2027-01-04/autoescola-eldorado-2-meta-2027_LINK.png",
+    "sticker": "Link",
+    "opcoes": "Link: WhatsApp da unidade · Texto: Quero tirar em 2027",
+    "codigo": "04/01-A2"
+   }
+  ]
+ },
+ "autoescola-caarapo": {
+  "nome": "Nova Alvorada Caarapó",
+  "para": "DYALOG_CAARAPO",
+  "stories": [
+   {
+    "hora": "08:00",
+    "arte": "conteudo/artes/2027-01-04/autoescola-caarapo-1-meta-2027_ENQUETE.png",
+    "sticker": "Enquete",
+    "opcoes": "Opções: Tá na lista! / Ainda não",
+    "codigo": "04/01-A1"
+   },
+   {
+    "hora": "12:30",
+    "arte": "conteudo/artes/2027-01-04/autoescola-caarapo-2-meta-2027_LINK.png",
+    "sticker": "Link",
+    "opcoes": "Link: WhatsApp da unidade · Texto: Quero tirar em 2027",
+    "codigo": "04/01-A2"
+   }
+  ]
+ },
+ "autoescola-itaquirai": {
+  "nome": "Nova Alvorada Itaquiraí",
+  "para": "DYALOG_ITAQUIRAI",
+  "stories": [
+   {
+    "hora": "08:00",
+    "arte": "conteudo/artes/2027-01-04/autoescola-itaquirai-1-meta-2027_ENQUETE.png",
+    "sticker": "Enquete",
+    "opcoes": "Opções: Tá na lista! / Ainda não",
+    "codigo": "04/01-A1"
+   },
+   {
+    "hora": "12:30",
+    "arte": "conteudo/artes/2027-01-04/autoescola-itaquirai-2-meta-2027_LINK.png",
+    "sticker": "Link",
+    "opcoes": "Link: WhatsApp da unidade · Texto: Quero tirar em 2027",
+    "codigo": "04/01-A2"
+   }
+  ]
+ }
+}

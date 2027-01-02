@@ -1,0 +1,63 @@
+{
+ "_aprovado": false,
+ "autoescola-eldorado": {
+  "nome": "Nova Alvorada Eldorado",
+  "para": "DYALOG_ELDORADO",
+  "stories": [
+   {
+    "hora": "08:00",
+    "arte": "conteudo/artes/2027-01-05/autoescola-eldorado-1-placa-preferencia_ENQUETE.png",
+    "sticker": "Enquete",
+    "opcoes": "Opções: Dê a preferência ✅ / Pare (resposta às 12h30)",
+    "codigo": "05/01-A1"
+   },
+   {
+    "hora": "12:30",
+    "arte": "conteudo/artes/2027-01-05/autoescola-eldorado-2-placa-preferencia-resposta.png",
+    "sticker": "Nenhum",
+    "opcoes": "",
+    "codigo": "05/01-A2"
+   }
+  ]
+ },
+ "autoescola-caarapo": {
+  "nome": "Nova Alvorada Caarapó",
+  "para": "DYALOG_CAARAPO",
+  "stories": [
+   {
+    "hora": "08:00",
+    "arte": "conteudo/artes/2027-01-05/autoescola-caarapo-1-placa-preferencia_ENQUETE.png",
+    "sticker": "Enquete",
+    "opcoes": "Opções: Dê a preferência ✅ / Pare (resposta às 12h30)",
+    "codigo": "05/01-A1"
+   },
+   {
+    "hora": "12:30",
+    "arte": "conteudo/artes/2027-01-05/autoescola-caarapo-2-placa-preferencia-resposta.png",
+    "sticker": "Nenhum",
+    "opcoes": "",
+    "codigo": "05/01-A2"
+   }
+  ]
+ },
+ "autoescola-itaquirai": {
+  "nome": "Nova Alvorada Itaquiraí",
+  "para": "DYALOG_ITAQUIRAI",
+  "stories": [
+   {
+    "hora": "08:00",
+    "arte": "conteudo/artes/2027-01-05/autoescola-itaquirai-1-placa-preferencia_ENQUETE.png",
+    "sticker": "Enquete",
+    "opcoes": "Opções: Dê a preferência ✅ / Pare (resposta às 12h30)",
+    "codigo": "05/01-A1"
+   },
+   {
+    "hora": "12:30",
+    "arte": "conteudo/artes/2027-01-05/autoescola-itaquirai-2-placa-preferencia-resposta.png",
+    "sticker": "Nenhum",
+    "opcoes": "",
+    "codigo": "05/01-A2"
+   }
+  ]
+ }
+}

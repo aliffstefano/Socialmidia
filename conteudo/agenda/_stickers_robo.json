@@ -647,5 +647,93 @@
     "Menos faltas"
    ]
   }
+ ],
+ "1-meta-2027_ENQUETE.png": [
+  {
+   "type": "poll",
+   "question": "Tá nas suas metas?",
+   "options": [
+    "Tá na lista!",
+    "Ainda não"
+   ]
+  }
+ ],
+ "2-meta-2027_LINK.png": [
+  {
+   "type": "link",
+   "url": "WHATSAPP",
+   "text": "Quero tirar em 2027"
+  }
+ ],
+ "1-placa-preferencia_ENQUETE.png": [
+  {
+   "type": "poll",
+   "question": "O que essa placa quer dizer?",
+   "options": [
+    "Dê a preferência",
+    "Pare"
+   ]
+  }
+ ],
+ "2-placa-preferencia-resposta.png": [],
+ "1-mito-morrer_ENQUETE.png": [
+  {
+   "type": "poll",
+   "question": "Mito ou verdade?",
+   "options": [
+    "Mito",
+    "Verdade"
+   ]
+  }
+ ],
+ "2-mito-morrer-resposta.png": [],
+ "1-pronto-2027_SLIDER.png": [
+  {
+   "type": "slider",
+   "question": "Quão pronto você está?",
+   "emoji": "🔥"
+  }
+ ],
+ "2-falta-comecar_CAIXINHA.png": [
+  {
+   "type": "question",
+   "question": "O que falta pra você começar?"
+  }
+ ],
+ "1-carro-moto_ENQUETE.png": [
+  {
+   "type": "poll",
+   "question": "Qual você quer tirar?",
+   "options": [
+    "Carro",
+    "Moto",
+    "Os dois"
+   ]
+  }
+ ],
+ "2-carro-moto_LINK.png": [
+  {
+   "type": "link",
+   "url": "WHATSAPP",
+   "text": "Quero começar"
+  }
+ ],
+ "1-rotatoria_ENQUETE.png": [
+  {
+   "type": "poll",
+   "question": "Quem tem a preferência?",
+   "options": [
+    "Quem já está nela",
+    "Quem vai entrar"
+   ]
+  }
+ ],
+ "2-rotatoria-resposta.png": [],
+ "domingo-cnh_SLIDER.png": [
+  {
+   "type": "slider",
+   "question": "Quanto você quer?",
+   "emoji": "😍"
+  }
  ]
 }

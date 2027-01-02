@@ -1,0 +1,66 @@
+{
+ "_aprovado": false,
+ "autoescola-eldorado": {
+  "nome": "Nova Alvorada Eldorado",
+  "para": "DYALOG_ELDORADO",
+  "stories": [
+   {
+    "hora": "10:00",
+    "arte": "conteudo/artes/2027-01-09/autoescola-eldorado-1-rotatoria_ENQUETE.png",
+    "sticker": "Enquete",
+    "opcoes": "Opções: Quem já está nela ✅ / Quem vai entrar (resposta às 19h)",
+    "codigo": "09/01-A1"
+   },
+   {
+    "hora": "19:00",
+    "arte": "conteudo/artes/2027-01-09/autoescola-eldorado-2-rotatoria-resposta.png",
+    "sticker": "Nenhum",
+    "opcoes": "",
+    "codigo": "09/01-A2"
+   }
+  ],
+  "obs": "Eldorado fechada aos sábados: o robô posta, respostas na segunda."
+ },
+ "autoescola-caarapo": {
+  "nome": "Nova Alvorada Caarapó",
+  "para": "DYALOG_CAARAPO",
+  "stories": [
+   {
+    "hora": "10:00",
+    "arte": "conteudo/artes/2027-01-09/autoescola-caarapo-1-rotatoria_ENQUETE.png",
+    "sticker": "Enquete",
+    "opcoes": "Opções: Quem já está nela ✅ / Quem vai entrar (resposta às 19h)",
+    "codigo": "09/01-A1"
+   },
+   {
+    "hora": "19:00",
+    "arte": "conteudo/artes/2027-01-09/autoescola-caarapo-2-rotatoria-resposta.png",
+    "sticker": "Nenhum",
+    "opcoes": "",
+    "codigo": "09/01-A2"
+   }
+  ],
+  "obs": "Eldorado fechada aos sábados: o robô posta, respostas na segunda."
+ },
+ "autoescola-itaquirai": {
+  "nome": "Nova Alvorada Itaquiraí",
+  "para": "DYALOG_ITAQUIRAI",
+  "stories": [
+   {
+    "hora": "10:00",
+    "arte": "conteudo/artes/2027-01-09/autoescola-itaquirai-1-rotatoria_ENQUETE.png",
+    "sticker": "Enquete",
+    "opcoes": "Opções: Quem já está nela ✅ / Quem vai entrar (resposta às 19h)",
+    "codigo": "09/01-A1"
+   },
+   {
+    "hora": "19:00",
+    "arte": "conteudo/artes/2027-01-09/autoescola-itaquirai-2-rotatoria-resposta.png",
+    "sticker": "Nenhum",
+    "opcoes": "",
+    "codigo": "09/01-A2"
+   }
+  ],
+  "obs": "Eldorado fechada aos sábados: o robô posta, respostas na segunda."
+ }
+}
